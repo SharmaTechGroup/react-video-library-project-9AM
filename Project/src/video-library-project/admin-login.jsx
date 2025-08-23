@@ -1,6 +1,8 @@
 import axios from "axios";
 import { useFormik } from "formik";
 import { Link, useNavigate } from "react-router-dom";
+import { TextField, Button } from "@mui/material"; 
+
 
 export function AdminLogin(){
 
@@ -35,12 +37,14 @@ export function AdminLogin(){
             <h3>Admin Login</h3>
             <form onSubmit={formik.handleSubmit}>
                 <dl>
-                    <dt>Admin Id</dt>
-                    <dd><input type="text" onChange={formik.handleChange} name="admin_id" className="form-control" /></dd>
+                    <dd>
+                      <TextField className="w-100" onChange={formik.handleChange} name="admin_id" label="Admin Id" variant="standard" />
+                    </dd>
                     <dt>Password</dt>
                     <dd><input type="password" onChange={formik.handleChange} name="password" className="form-control" /></dd>
                 </dl>
                 <button type="submit" className="btn btn-warning"> Login </button>
+
                 <Link to="/" className="btn btn-danger mx-2"> Cancel </Link>
             </form>
         </div>

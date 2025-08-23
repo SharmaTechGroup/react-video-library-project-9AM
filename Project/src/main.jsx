@@ -31,9 +31,10 @@ import { FakestoreIndex } from './fakestore/fakestore-index.jsx'
 import { ContextDemo } from './components/context-demo/context-demo.jsx'
 import { ShoppingIndex } from './shopping/shopping-index.jsx'
 import { VideoIndex } from './video-library-project/video-index.jsx'
+import { Register } from './class-components/register.jsx'
 
 createRoot(document.getElementById('root')).render(
   
-    <VideoIndex />
+    <FakestoreIndex />
   
 )
